@@ -97,7 +97,7 @@ python3 -m pip install paramiko
 
 `nmap` · `curl` · `python3` · `paramiko` · `base64` · `hashlib` · `sha256sum` · `md5sum` · a PHP one-liner
 
-Every command we ran - what it does and why we used it - is documented in [`COMMANDS.md`](COMMANDS.md).
+Every command we ran - what it does and why we used it - is documented in [`COMMANDS.md`](COMMANDS.md). Installation, usage and flag reference for every tool is in [`TOOLS.md`](TOOLS.md).
 
 ---
 
