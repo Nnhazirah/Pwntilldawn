@@ -1,0 +1,7 @@
+# Normalize line endings so the shell script stays runnable on Linux
+*.sh   text eol=lf
+*.md   text eol=lf
+
+# Binary artefacts - never touch these
+*.docx binary
+*.png  binary
