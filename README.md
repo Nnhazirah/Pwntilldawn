@@ -85,17 +85,6 @@ debug disclosure  ──▶  JWT credentials  ──▶  cookie forgery  ──�
 
 ---
 
-## 📄 Deliverables
-
-| File | What it is |
-| :--- | :--- |
-| [`docs/VA_Evidence_Report_MerryGoRound.docx`](docs/VA_Evidence_Report_MerryGoRound.docx) | Full evidence report - every command and output, findings with CVSS, recommendations |
-| [`terminal/kali_merry_go_round.bat`](terminal/kali_merry_go_round.bat) | Kali-styled terminal replay of the engagement (press Enter to step through) |
-| [`assets/attack-flow.png`](assets/attack-flow.png) | Attack flow diagram |
-| [`assets/privilege-pivot.png`](assets/privilege-pivot.png) | Privilege pivot diagram |
-
----
-
 ## 🛠️ Tooling
 
 ```bash
